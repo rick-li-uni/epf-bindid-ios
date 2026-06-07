@@ -1,0 +1,29 @@
+name: EPFBindIDPOC
+options:
+  bundleIdPrefix: com.epf.poc
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  EPFBindIDPOC:
+    type: application
+    platform: iOS
+    sources:
+      - path: EPFBindIDPOC/Sources
+      - path: EPFBindIDPOC/Resources
+    info:
+      path: EPFBindIDPOC/Resources/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: false
+        NSCameraUsageDescription: "Camera access is needed to scan a QR code containing the Transmit WebAuthn page URL."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.epf.poc.EPFBindIDPOC
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
