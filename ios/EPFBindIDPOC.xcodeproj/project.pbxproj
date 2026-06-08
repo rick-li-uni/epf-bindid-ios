@@ -20,7 +20,7 @@
 /* Begin PBXFileReference section */
 		0311B0CBEC6475F1BBBF3CC4 /* QRScannerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScannerScreen.swift; sourceTree = "<group>"; };
 		0790ED01DFEEA09E859801BE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		081653CD6EB26E97C4F3ADB5 /* EPFBindIDPOC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = EPFBindIDPOC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		081653CD6EB26E97C4F3ADB5 /* EPFBindIDPOC.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = EPFBindIDPOC.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1159FB77F3A60DBEC69A4826 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2319A74189713B2EEB3D4346 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
 		495ABDFB12FEC5C9656D5009 /* WebViewScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebViewScreen.swift; sourceTree = "<group>"; };
@@ -102,6 +102,8 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
 			};
 			buildConfigurationList = 60CB79FF13FA3AF32A38479B /* Build configuration list for PBXProject "EPFBindIDPOC" */;
 			developmentRegion = en;
@@ -157,7 +159,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = 5LFG7QCJ8Z;
 				INFOPLIST_FILE = EPFBindIDPOC/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -176,7 +177,6 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				DEVELOPMENT_TEAM = 5LFG7QCJ8Z;
 				INFOPLIST_FILE = EPFBindIDPOC/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera.any" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EPFBindIDPOC">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          Receives the redirect at the end of the Custom-Tabs-based "auth session"
+          flow (RedirectAuthSessionScreen). Registered for
+          epfbindidpoc://callback/... — mirrors how ASWebAuthenticationSession's
+          callbackURLScheme works on iOS: the Transmit/CIBA page must be
+          configured server-side to redirect here once the flow completes.
+          android:launchMode="singleTask" avoids piling up duplicate task entries
+          each time Chrome hands control back to the app.
+        -->
+        <activity
+            android:name=".webauthn.RedirectCallbackActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data
+                    android:scheme="${redirectScheme}"
+                    android:host="${redirectHost}" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
